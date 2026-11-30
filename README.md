@@ -6,8 +6,6 @@
 ![React](https://img.shields.io/badge/React-18-61dafb)
 
 CardCraft is a full-stack web app that lets people **create, edit and share digital business cards** as a modern alternative to printed ones. Every card gets a unique public link and a **QR code**, so it can be shared by scanning, messaging, or saving straight to a phone's contacts.
-
-## Features
 ## Screenshots
 
 | Dashboard | Editor |
@@ -16,7 +14,7 @@ CardCraft is a full-stack web app that lets people **create, edit and share digi
 
 ![Public card with QR code](docs/screenshots/public-card.png)
 
-
+## Features
 | Area | What is implemented |
 |---|---|
 | **Create / edit / share cards** | Full CRUD for cards with a live preview, custom theme colour and shareable public page |
